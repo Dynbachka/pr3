@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="pr3/pr3.csproj" />
+  <Project Path="TestProject1/TestProject1.csproj" />
+</Solution>
